@@ -1,0 +1,6 @@
+{
+  "name": "Luxury Fashion",
+  "description": "প্রিমিয়াম নারীদের ফ্যাশন ই-কমার্স ওয়েবসাইট - ১০০% খাঁটি পণ্য ও ফাস্ট ডেলিভারি",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
